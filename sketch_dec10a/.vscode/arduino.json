@@ -1,0 +1,5 @@
+{
+    "board": "arduino:avr:uno",
+    "sketch": "sketch_dec10a.ino",
+    "port": "/dev/tty.usbmodem1101"
+}
